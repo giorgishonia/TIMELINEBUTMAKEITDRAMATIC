@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TimelineButMakeItDramatic</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+        <div class="noise"></div>
+    </div>
+
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-emoji">📜</span>
+                <div class="logo-text">
+                    <span class="logo-main">Timeline</span>
+                    <span class="logo-accent">Dramatic</span>
+                </div>
+            </div>
+            <p class="tagline">History, but emotionally unstable</p>
+        </header>
+
+        <!-- Main Input Card -->
+        <div class="main-card">
+            <div class="input-section">
+                <input type="text" id="eventInput" placeholder="Type any historical event..." autocomplete="off">
+
+                <div class="drama-controls">
+                    <div class="range-header">
+                        <span class="drama-label">Chaos Level</span>
+                        <span class="drama-value" id="dramaValueEmoji">🔥</span>
+                    </div>
+                    <div class="range-wrapper">
+                        <input type="range" id="dramaLevel" min="1" max="5" value="3" step="1">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Format Selector - Horizontal Tabs -->
+            <div class="format-tabs">
+                <button class="tab active" data-format="twitter">
+                    <span class="tab-icon">𝕏</span>
+                    <span class="tab-label">Twitter</span>
+                </button>
+                <button class="tab" data-format="reddit">
+                    <span class="tab-icon">🔴</span>
+                    <span class="tab-label">Reddit</span>
+                </button>
+                <button class="tab" data-format="discord">
+                    <span class="tab-icon">💬</span>
+                    <span class="tab-label">Discord</span>
+                </button>
+                <button class="tab" data-format="messenger">
+                    <span class="tab-icon">💭</span>
+                    <span class="tab-label">Chat</span>
+                </button>
+                <button class="tab" id="tiktok" data-format="tiktok">
+                    <span class="tab-icon">🎵</span>
+                    <span class="tab-label">TikTok</span>
+                </button>
+                <button class="tab" data-format="reality">
+                    <span class="tab-icon">📺</span>
+                    <span class="tab-label">Reality TV</span>
+                </button>
+            </div>
+
+            <!-- Generate Button -->
+            <button class="generate-btn" id="generateBtn">
+                <span class="btn-content">
+                    <span class="btn-icon">✨</span>
+                    <span class="btn-text">Generate Drama</span>
+                </span>
+                <div class="btn-loader"></div>
+            </button>
+        </div>
+
+        <!-- Results -->
+        <div class="result-section" id="resultSection">
+            <div class="result-header">
+                <h2 class="result-title" id="resultTitle"></h2>
+                <div class="result-actions">
+                    <button class="action-btn" id="copyBtn" title="Copy">📋</button>
+                    <button class="action-btn" id="regenBtn" title="Regenerate">🔄</button>
+                </div>
+            </div>
+            <div class="result-content" id="resultContent"></div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>AI-powered historical chaos • Facts stay real, drama gets amplified</p>
+        </footer>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script type="module" src="app.js"></script>
+</body>
+
+</html>
